@@ -9,7 +9,7 @@ updates:
       exclude:
         - "com.slack.api:*"
     ignore:
-      - dependency-name: "tyrus-standalone-client"
+      - dependency-name: "org.glassfish.tyrus.bundles:tyrus-standalone-client"
         versions: [ "2.x" ]
     groups:
       bolt-gradle:
@@ -24,7 +24,7 @@ updates:
       exclude:
         - "com.slack.api:*"
     ignore:
-      - dependency-name: "tyrus-standalone-client"
+      - dependency-name: "org.glassfish.tyrus.bundles:tyrus-standalone-client"
         versions: [ "2.x" ]
     groups:
       bolt-maven:
