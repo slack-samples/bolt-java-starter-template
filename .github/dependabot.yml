@@ -5,7 +5,7 @@ updates:
     schedule:
       interval: "weekly"
     ignore:
-      - dependency-name: "tyrus-standalone-client"
+      - dependency-name: "org.glassfish.tyrus.bundles:tyrus-standalone-client"
         versions: [ "2.x" ]
     groups:
       bolt-gradle:
@@ -16,7 +16,7 @@ updates:
     schedule:
       interval: "weekly"
     ignore:
-      - dependency-name: "tyrus-standalone-client"
+      - dependency-name: "org.glassfish.tyrus.bundles:tyrus-standalone-client"
         versions: [ "2.x" ]
     groups:
       bolt-maven:
