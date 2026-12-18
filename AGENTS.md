@@ -22,7 +22,7 @@ Run `gradle spotlessApply` or `mvn spotless:apply` to fix formatting.
 ## Code Style
 
 - Java is formatted with Palantir Java Format through Spotless. Markdown files are formatted by Spotless too.
-- Listeners live in `src/main/java/listeners/`, one folder per Slack Platform feature. `Main.java` stays thin and only routes requests.
+- Listeners live in `src/main/java/listeners/`, one folder per Slack Platform feature. `Main.java` starts the app and stays thin, so listener logic goes in those folders.
 
 ## Repo Traps
 
